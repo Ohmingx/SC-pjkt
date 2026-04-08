@@ -28,8 +28,8 @@ def run_simulation(mode="static", gui=False):
         print(f"Warning: {binary} not found. Falling back to sumo.")
         sumoBinary = checkBinary('sumo')
         
-    # Added "--start" to automatically play the simulation when GUI opens
-    traci.start([sumoBinary, "-c", "sumo_config/simulation.sumocfg", "--no-step-log", "true", "--start", "true"])
+    # Added "--start" to automatically play the simulation when GUI opens, and "--delay 200" to slow it down by 200ms per step
+    traci.start([sumoBinary, "-c", "sumo_config/simulation.sumocfg", "--no-step-log", "true", "--start", "true", "--delay", "200"])
     
     tls_ids = ["C1", "C2"]
     
