@@ -1,0 +1,15 @@
+<nodes>
+    <!-- Two Traffic Light Controllers spaced 250m apart -->
+    <node id="C1" x="-125.0" y="0.0" type="traffic_light"/>
+    <node id="C2" x="125.0" y="0.0" type="traffic_light"/>
+    
+    <!-- Boundary Nodes for C1 -->
+    <node id="N1" x="-125.0" y="500.0" type="priority"/>
+    <node id="S1" x="-125.0" y="-500.0" type="priority"/>
+    <node id="W" x="-625.0" y="0.0" type="priority"/>
+
+    <!-- Boundary Nodes for C2 -->
+    <node id="N2" x="125.0" y="500.0" type="priority"/>
+    <node id="S2" x="125.0" y="-500.0" type="priority"/>
+    <node id="E" x="625.0" y="0.0" type="priority"/>
+</nodes>

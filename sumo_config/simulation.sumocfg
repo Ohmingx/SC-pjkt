@@ -1,0 +1,14 @@
+<configuration>
+    <input>
+        <net-file value="complex_intersection.net.xml"/>
+        <route-files value="traffic.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="2000"/>
+    </time>
+    <processing>
+        <!-- Disable teleporting to truly measure delays -->
+        <time-to-teleport value="-1"/>
+    </processing>
+</configuration>

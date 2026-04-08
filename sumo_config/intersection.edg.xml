@@ -1,0 +1,25 @@
+<edges>
+    <!-- West to C1 and C1 to West -->
+    <edge id="W2C1" from="W" to="C1" numLanes="3" speed="15.0"/>
+    <edge id="C12W" from="C1" to="W" numLanes="3" speed="15.0"/>
+    
+    <!-- North/South for C1 -->
+    <edge id="N12C1" from="N1" to="C1" numLanes="3" speed="15.0"/>
+    <edge id="C12N1" from="C1" to="N1" numLanes="3" speed="15.0"/>
+    <edge id="S12C1" from="S1" to="C1" numLanes="3" speed="15.0"/>
+    <edge id="C12S1" from="C1" to="S1" numLanes="3" speed="15.0"/>
+    
+    <!-- Internal Corridor Between C1 and C2 (250m long) -->
+    <edge id="C12C2" from="C1" to="C2" numLanes="3" speed="15.0"/>
+    <edge id="C22C1" from="C2" to="C1" numLanes="3" speed="15.0"/>
+    
+    <!-- North/South for C2 -->
+    <edge id="N22C2" from="N2" to="C2" numLanes="3" speed="15.0"/>
+    <edge id="C22N2" from="C2" to="N2" numLanes="3" speed="15.0"/>
+    <edge id="S22C2" from="S2" to="C2" numLanes="3" speed="15.0"/>
+    <edge id="C22S2" from="C2" to="S2" numLanes="3" speed="15.0"/>
+    
+    <!-- East to C2 and C2 to East -->
+    <edge id="E2C2" from="E" to="C2" numLanes="3" speed="15.0"/>
+    <edge id="C22E" from="C2" to="E" numLanes="3" speed="15.0"/>
+</edges>
