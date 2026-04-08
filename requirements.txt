@@ -5,3 +5,4 @@ sumolib
 matplotlib
 pandas
 numpy
+scipy
